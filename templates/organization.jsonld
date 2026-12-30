@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Example Digital Agency",
+  "url": "https://example.com/",
+  "logo": "https://example.com/logo.png",
+  "description": "Full-service digital marketing, SEO, AEO, and web development agency.",
+  "areaServed": [
+    "India",
+    "United States"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/company/example"
+  ]
+}
